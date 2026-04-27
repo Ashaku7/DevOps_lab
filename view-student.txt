@@ -1,0 +1,1 @@
+this file views student details
